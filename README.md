@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ByRazyor
 
-- 📫 You ncan reach me via discord, my tag is @byrazyor
+- 📫 You can reach me via discord, my tag is @byrazyor
 
 
 <!---
